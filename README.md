@@ -1,8 +1,8 @@
 ## Hi, I'm Zeynep 👋
 
-Computer Science student at Case Western Reserve University (minors in Economics and Mathematics), starting the integrated Master of Supply Chain Management at Weatherhead.
+B.S. in Computer Science at Case Western Reserve University (minors in Economics and Mathematics), starting the integrated Master of Supply Chain Management at Weatherhead.
 
-I like building software that solves real operations and business problems, and I want to work as a forward deployed engineer: close to the people who use what I build.
+I like building software that solves real operations and business problems, such as optimization and forecasting, and I want to work as a forward deployed engineer: close to the people who use what I build.
 
 ### Open source
 - **[sigstore/model-transparency #701](https://github.com/sigstore/model-transparency/pull/701)** (OpenSSF, supply chain security for ML models): deprecated following symlinks when signing models, with a CLI warning, a `DeprecationWarning` in the signing API, tests and a changelog entry. Reviewed and merged by the maintainers.
@@ -16,7 +16,7 @@ I like building software that solves real operations and business problems, and 
 | [Odoo Custom Modules](https://github.com/zeynepbastas/odoo-custom-modules) | Odoo 19 practice modules from my ERP consulting internship | Python, Odoo |
 
 ### Current team work
-- **TSA Global app (Turkish Student Association, Executive Board, Tech team):** a team of five building a hub that connects Turkish students abroad with mentors and professional opportunities, already in use. My merged feature: admin-only direct messages. Now building event registration through the Luma API.
+- **[TSA Global app](https://app.tsaglobal.org/) (Turkish Student Association, Executive Board, Tech team):** a team of five building a hub that connects Turkish students abroad with mentors and professional opportunities, already in use. My merged feature: admin-only direct messages. Now building event registration through the Luma API.
 
 ### Work I can't share as code
 - **Case School of Engineering:** student developer building internal apps (purchasing, building access, salary lookup) with Power Apps and Power Automate
